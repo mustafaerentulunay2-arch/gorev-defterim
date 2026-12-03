@@ -52,6 +52,7 @@ Aşağıdaki kolajda üç sayfanın masaüstü görüntüleri ve mobil görünü
 - GitHub Pages derlemesi ve yayın işlemi başarıyla tamamlanmıştır.
 - HTML sayfalarındaki CSS ve JavaScript dosya yolları proje klasör yapısıyla eşleşir.
 - JavaScript dosyasının sözdizimi `node --check js/script.js` ile kontrol edilmiştir.
+- Kontrollü Node.js DOM/localStorage testinde boş görev, görev ekleme, yenileme sonrası görevin geri yüklenmesi, tamamlama, geri alma, silme ve iletişim formunun boş/hatalı/geçerli e-posta senaryoları kontrol edilmiştir. Bu test gerçek tarayıcı otomasyonu değildir.
 - CSS içinde Flexbox/Grid ve iki responsive media query bulunur.
 - Kullanıcı tarafından paylaşılan canlı site ekran görüntülerinde üç sayfanın tasarımı, görev ekleme ve görev durumunu değiştirme arayüzleri görülmektedir.
 - İletişim formu bir doğrulama demosudur; sunucuya veya e-posta servisine bağlı değildir ve gerçek mesaj göndermez.
