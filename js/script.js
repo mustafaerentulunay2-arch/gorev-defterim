@@ -116,7 +116,7 @@ if (iletisimFormu) {
       sonuc.textContent = 'Lütfen tüm alanları doldurun.';
       return;
     }
-    const emailDeseni = /^[^\\s@]+@[^\\s@]+\\.[^\\s@]+$/;
+    const emailDeseni = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
     if (!emailDeseni.test(email)) {
       sonuc.textContent = 'Lütfen geçerli bir e-posta adresi girin.';
       return;
