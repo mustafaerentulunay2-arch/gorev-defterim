@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Görev Defterim projesi hakkında bilgi ve iletişim formu.">
+  <title>Görev Defterim - Hakkında</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <header>
+    <h1>Görev Defterim</h1>
+    <nav aria-label="Ana menü">
+      <a href="index.html">Ana Sayfa</a>
+      <a href="gorevler.html">Görevlerim</a>
+      <a href="hakkinda.html" aria-current="page">Hakkında</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="sayfa-icerik hakkinda-icerik">
+      <h2>Hakkımızda</h2>
+      <p>Görev Defterim, günlük görevlerini kolayca planlaman ve takip etmen için hazırlanmış basit bir web uygulamasıdır.</p>
+
+      <h3>İletişim</h3>
+      <form id="iletisimForm" class="iletisim-form" novalidate>
+        <label class="sr-only" for="ad">Adınız</label>
+        <input type="text" id="ad" name="ad" maxlength="60" placeholder="Adınız">
+
+        <label class="sr-only" for="email">E-posta adresiniz</label>
+        <input type="email" id="email" name="email" placeholder="ornek@mail.com">
+
+        <label class="sr-only" for="mesaj">Mesajınız</label>
+        <textarea id="mesaj" name="mesaj" rows="4" maxlength="500" placeholder="Mesajınız"></textarea>
+
+        <button class="buton" type="submit">Gönder</button>
+        <p id="formMesaj" class="mesaj" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 Görev Defterim</p>
+  </footer>
+</body>
+</html>

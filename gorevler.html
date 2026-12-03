@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Görevlerini ekle, tamamla ve sil.">
+  <title>Görev Defterim - Görevlerim</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <header>
+    <h1>Görev Defterim</h1>
+    <nav aria-label="Ana menü">
+      <a href="index.html">Ana Sayfa</a>
+      <a href="gorevler.html" aria-current="page">Görevlerim</a>
+      <a href="hakkinda.html">Hakkında</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="sayfa-icerik">
+      <h2>Görevlerim</h2>
+      <p>Yapılacak görevlerini aşağıya yazabilirsin.</p>
+
+      <form id="gorevForm" class="gorev-form">
+        <label class="sr-only" for="gorevInput">Yeni görev</label>
+        <input type="text" id="gorevInput" maxlength="100" placeholder="Yeni görev yaz..." autocomplete="off">
+        <button class="buton" type="submit">Görev Ekle</button>
+      </form>
+      <p id="gorevUyari" class="mesaj" role="status" aria-live="polite"></p>
+
+      <ul id="gorevListesi" class="gorev-listesi" aria-label="Görev listesi"></ul>
+      <p id="bosListe" class="bos-liste">Henüz görev eklemedin.</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 Görev Defterim</p>
+  </footer>
+</body>
+</html>
