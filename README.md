@@ -2,27 +2,32 @@
 
 **Öğrenci:** Mustafa Eren Tulunay  
 **Öğrenci numarası:** 241130075  
+**Üniversite / Program:** İstanbul Arel Üniversitesi / Bilgisayar Programcılığı  
 **Ders:** Web Programlama (MBLP213)  
+**Öğretim görevlisi:** Öğr. Gör. Betül IŞIK  
 
+## Yayın bağlantıları
+- **Canlı site:** https://mustafaerentulunay2-arch.github.io/gorev-defterim/
+- **GitHub deposu:** https://github.com/mustafaerentulunay2-arch/gorev-defterim
 
-Görev Defterim, günlük görevleri eklemek, tamamlamak, silmek ve takip etmek için hazırlanmış üç sayfalı bir web sitesidir.
+## Projenin amacı
+Görev Defterim, günlük görevleri tek bir yerde listelemek ve tamamlanma durumlarını takip etmek isteyen kullanıcılar için hazırlanmış üç sayfalı, mobil uyumlu bir web uygulamasıdır.
 
 ## Sayfalar
-- **Ana Sayfa (`index.html`):** Uygulamanın tanıtımı ve Görevlerim sayfasına yönlendirme.
+- **Ana Sayfa (`index.html`):** Uygulama tanıtımı ve Görevlerim sayfasına yönlendirme.
 - **Görevlerim (`gorevler.html`):** Görev ekleme, tamamlama, geri alma ve silme.
-- **Hakkında (`hakkinda.html`):** Projenin amacı ve JavaScript ile doğrulanan iletişim formu.
+- **Hakkında (`hakkinda.html`):** Proje açıklaması ve JavaScript ile doğrulanan iletişim formu.
 
 ## Özellikler
-- En az üç HTML sayfası ve tüm sayfalarda ortak menü / alt bilgi
-- Semantik HTML5 etiketleri: `header`, `nav`, `main`, `section`, `footer`
-- Harici CSS dosyası, CSS Grid/Flexbox ve responsive media query
-- JavaScript fonksiyonları, dizi ve nesne kullanımı
-- `submit` ve `click` olaylarıyla sayfa içeriğinin güncellenmesi
-- Boş görev kontrolü ve iletişim formunda boş alan / e-posta biçimi doğrulaması
-- Görevleri `localStorage` ile aynı tarayıcıda saklama (isteğe bağlı geliştirme)
+- Üç HTML sayfasında ortak menü ve alt bilgi.
+- Semantik HTML5 etiketleri: `header`, `nav`, `main`, `section`, `footer`.
+- Harici CSS, Flexbox/Grid ve mobil medya sorguları.
+- JavaScript fonksiyonları, dizi, nesne, `submit` ve `click` olayları.
+- Boş görev ve iletişim formu alanları için kullanıcı mesajları; e-posta biçimi kontrolü.
+- Görevleri aynı tarayıcıda `localStorage` ile saklama.
 
 ## Kullanılan teknolojiler
-HTML5, CSS3, JavaScript, localStorage, Visual Studio Code, Git ve GitHub.
+HTML5, CSS3, JavaScript, `localStorage`, Visual Studio Code, Git, GitHub ve GitHub Pages.
 
 ## Klasör yapısı
 ```text
@@ -34,72 +39,30 @@ gorev-defterim/
 │   └── style.css
 ├── js/
 │   └── script.js
-├── images/
-│   ├── ana-sayfa-masaustu.png
-│   ├── ana-sayfa-mobil.png
-│   ├── gorevler-masaustu.png
-│   ├── gorevler-mobil.png
-│   ├── hakkinda-masaustu.png
-│   └── hakkinda-mobil.png
-└── README.md
+└── images/
+    └── proje-ekran-goruntuleri.jpg
 ```
 
 ## Ekran görüntüleri
-Masaüstü görselleri, bu konuşmada paylaşılan çalışan taslak sürümünün tarayıcı görüntüleridir. Mobil görseller, final HTML/CSS kaynaklarından üretilmiş telefon genişliği önizlemeleridir; gerçek cihaz tarayıcısı ekran görüntüsü değildir. UZEM tesliminden önce tüm görselleri final klasörünü Live Server ile açarak yeniden alın ve bu dosyaların yerine koyun.
+Aşağıdaki kolajda üç sayfanın masaüstü görüntüleri ve mobil görünüm önizlemeleri yer alır. Masaüstü görüntüleri 3 Aralık 2026 tarihinde GitHub Pages üzerinde açılmış siteden alınmıştır. Mobil görüntüler 390 px genişliğinde ekran düzeni önizlemeleridir; fiziksel telefon fotoğrafı değildir.
 
-### Ana Sayfa
-![Ana Sayfa - masaüstü](images/ana-sayfa-masaustu.png)
-![Ana Sayfa - mobil önizleme](images/ana-sayfa-mobil.png)
+![Görev Defterim ekran görüntüleri](images/proje-ekran-goruntuleri.jpg)
 
-### Görevlerim
-![Görevlerim - masaüstü](images/gorevler-masaustu.png)
-![Görevlerim - mobil önizleme](images/gorevler-mobil.png)
-
-### Hakkında
-![Hakkında - masaüstü](images/hakkinda-masaustu.png)
-![Hakkında - mobil önizleme](images/hakkinda-mobil.png)
-
-## Bilgisayarda çalıştırma
-1. Proje klasörünü Visual Studio Code ile açın.
-2. `index.html` dosyasını Live Server ile çalıştırın.
-3. Üst menüden diğer sayfalara geçin.
-4. Görev ekleme, tamamlama, geri alma ve silme işlemlerini deneyin.
-5. Sayfayı yenileyin; görevler aynı tarayıcıda saklanmış olmalıdır.
-6. Hakkında sayfasında boş alan ve hatalı e-posta denemeleri yapın.
-
-## GitHub ve GitHub Pages yayını
-1. GitHub hesabınızda **New repository** seçeneğiyle `gorev-defterim` adlı bir depo oluşturun. Depoyu **Public** yapın ve GitHub'ın otomatik README eklemesini seçmeyin.
-2. Bu proje klasörünü VS Code'da açıp Terminal'i açın ve şu komutları sırayla çalıştırın. URL bölümüne kendi deponuzun adresini yazın:
-
-```powershell
-git init
-git add .
-git commit -m "Proje teslimi"
-git branch -M main
-git remote add origin https://github.com/KULLANICI_ADI/gorev-defterim.git
-git push -u origin main
-```
-
-3. İsterseniz proje klasöründeki `github-yukle.ps1` dosyasını PowerShell'de çalıştırıp depo URL'sini sorulduğunda girebilirsiniz.
-4. Depoda **Settings → Pages** bölümüne girin.
-5. **Deploy from a branch**, Branch `main`, Folder `/ (root)` seçeneklerini seçip kaydedin.
-6. Yayınlandıktan sonra GitHub Pages bağlantısını aşağıya ve rapor kapağına yazın.
-
-GitHub deposu: `GitHub deposu oluşturulduktan sonra eklenecek`  
-Canlı site: `GitHub Pages yayını yapıldıktan sonra eklenecek`
+## Kontrol ve kapsam notları
+- GitHub Pages derlemesi ve yayın işlemi başarıyla tamamlanmıştır.
+- HTML sayfalarındaki CSS ve JavaScript dosya yolları proje klasör yapısıyla eşleşir.
+- JavaScript dosyasının sözdizimi `node --check js/script.js` ile kontrol edilmiştir.
+- CSS içinde Flexbox/Grid ve iki responsive media query bulunur.
+- Kullanıcı tarafından paylaşılan canlı site ekran görüntülerinde üç sayfanın tasarımı, görev ekleme ve görev durumunu değiştirme arayüzleri görülmektedir.
+- İletişim formu bir doğrulama demosudur; sunucuya veya e-posta servisine bağlı değildir ve gerçek mesaj göndermez.
+- Görevler SQL veritabanında değil, yalnızca aynı tarayıcıdaki `localStorage` alanında saklanır.
 
 ## Kısa sunum planı (yaklaşık 5 dakika)
 1. Projenin amacını ve hedef kullanıcısını tanıtın.
 2. Ana Sayfa, Görevlerim ve Hakkında sayfalarını menüden gösterin.
-3. Görev ekleyin, tamamlayın, geri alın ve silin; sayfayı yenileyerek localStorage kaydını gösterin.
-4. `js/script.js` içindeki görev dizisi/nesnesi, `gorevleriKaydet()` fonksiyonu ve form `submit` doğrulamasını açıklayın.
-5. İletişim formunda boş alan ve hatalı e-posta denemesi yapın; gelecekte eklenebilecek özellikleri belirtin.
-
-## Form hakkında
-İletişim formu boş alan ve e-posta biçimi doğrulaması yapan bir demo formudur. Sunucu veya e-posta servisi bağlı olmadığı için mesaj göndermez.
-
-## Veri saklama hakkında
-Görevler SQL veritabanında değil, tarayıcının `localStorage` alanında saklanır. Bu alan aynı tarayıcı ve cihazda kalıcıdır; başka cihaza otomatik aktarılmaz.
+3. Görev ekleme, tamamlama, geri alma ve silme işlevlerini gösterin.
+4. `js/script.js` içindeki görev dizisini/nesnesini, görevleri kaydetme fonksiyonunu ve form doğrulamasını açıklayın.
+5. `localStorage` kullanımını ve iletişim formunun demo kapsamını anlatın.
 
 ## Kaynak ve yapay zekâ desteği
-Proje kodlarının taslaklarının hazırlanması, düzenlenmesi ve hata ayıklama sürecinde ChatGPT (OpenAI) desteğinden yararlanılmıştır. Öğrenci, teslim öncesinde kodu incelemeli, çalışma mantığını öğrenmeli ve öğretim elemanının sorularını kendi cümleleriyle yanıtlayabilmelidir.
+Proje kodlarının taslağını hazırlama, düzenleme ve hata ayıklama sürecinde ChatGPT (OpenAI) desteğinden yararlanılmıştır. Proje raporu için İstanbul Arel Üniversitesi tarafından sağlanan Web Programlama Proje Raporu şablonu kullanılmıştır. Harici API kullanılmamıştır.
